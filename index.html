@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dadin Kowa Bakery</title>
+    <meta name="description" content="A warm, welcoming bakery serving fresh breads, pastries, and celebration cakes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">Dadin Kowa Bakery</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Order / Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh from the oven</p>
+            <h1>Warm breads and sweet memories, baked daily.</h1>
+            <p>From buttery pastries to rich celebration cakes, Dadin Kowa Bakery brings comfort and charm to every table.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="menu.html">See the menu</a>
+              <a class="btn btn-secondary" href="contact.html">Place an order</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Fresh pastries at a bakery counter" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Featured treat</p>
+            <h2>Golden cinnamon roll with caramel glaze</h2>
+          </div>
+          <div class="featured-card">
+            <img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?auto=format&fit=crop&w=900&q=80" alt="Cinnamon roll on a plate" />
+            <div>
+              <h3>Soft, fluffy, and just sweet enough</h3>
+              <p>Our signature cinnamon roll is baked fresh each morning and drizzled with house-made caramel glaze. It is a customer favorite for breakfast and gifting.</p>
+              <p class="price">₦2,500</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Dadin Kowa Bakery</p>
+        <p>Open daily · 7:00 AM – 8:00 PM</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
