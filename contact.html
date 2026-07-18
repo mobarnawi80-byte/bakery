@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order / Contact · Dadin Kowa Bakery</title>
+    <meta name="description" content="Order online or contact Dadin Kowa Bakery by phone and visit us in person." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">Dadin Kowa Bakery</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Order / Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="card">
+            <p class="eyebrow">Order & contact</p>
+            <h1>We would love to hear from you</h1>
+            <p>For custom cakes, bulk orders, or special requests, please reach out. We are happy to help plan your next celebration.</p>
+            <ul class="contact-list">
+              <li><strong>Phone:</strong> +234 810 000 0000</li>
+              <li><strong>Email:</strong> hello@dadinkowa.com</li>
+              <li><strong>Hours:</strong> Mon–Sun · 7:00 AM – 8:00 PM</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <form>
+              <label>
+                Name
+                <input type="text" placeholder="Your name" />
+              </label>
+              <label>
+                Email
+                <input type="email" placeholder="you@example.com" />
+              </label>
+              <label>
+                Order details
+                <textarea rows="4" placeholder="Tell us what you would like to order"></textarea>
+              </label>
+              <button class="btn btn-primary" type="submit">Send request</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section map-section">
+        <div class="container">
+          <iframe title="Bakery map" src="https://www.google.com/maps?q=Kano%20Nigeria&output=embed" loading="lazy"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Dadin Kowa Bakery</p>
+        <p>Open daily · 7:00 AM – 8:00 PM</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

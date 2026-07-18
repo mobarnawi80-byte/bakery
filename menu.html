@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu · Dadin Kowa Bakery</title>
+    <meta name="description" content="Browse our bakery menu by category with prices." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">Dadin Kowa Bakery</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html" class="active">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Order / Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Our menu</p>
+            <h1>Something warm for every craving</h1>
+          </div>
+
+          <div class="menu-grid">
+            <article class="card">
+              <h3>Fresh Breads</h3>
+              <ul class="menu-list">
+                <li><span>Classic loaf</span><strong>₦1,200</strong></li>
+                <li><span>Soft dinner rolls</span><strong>₦1,500</strong></li>
+                <li><span>Honey butter bun</span><strong>₦1,800</strong></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Pastries</h3>
+              <ul class="menu-list">
+                <li><span>Cinnamon twist</span><strong>₦1,000</strong></li>
+                <li><span>Butter croissant</span><strong>₦1,700</strong></li>
+                <li><span>Fruit danish</span><strong>₦1,400</strong></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Cakes & Desserts</h3>
+              <ul class="menu-list">
+                <li><span>Vanilla sponge cake</span><strong>₦4,500</strong></li>
+                <li><span>Chocolate fudge cake</span><strong>₦5,500</strong></li>
+                <li><span>Mini cupcakes</span><strong>₦2,000</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Dadin Kowa Bakery</p>
+        <p>Open daily · 7:00 AM – 8:00 PM</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
